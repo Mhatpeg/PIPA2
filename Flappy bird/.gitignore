@@ -1,0 +1,65 @@
+# --- Unity core ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emory[Cc]aptures/
+[Rr]ecordings/
+sysinfo.txt
+
+# --- IDEs / Proyectos autogenerados ---
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userprefs
+*.csproj
+*.unityproj
+*.sln
+*.tmp
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+mono_crash.*
+
+# --- Gradle/Android/iOS builds ---
+.gradle/
+*.apk
+*.aab
+*.app
+*.ipa
+*.xcodeproj
+*.xcworkspace
+*.xcuserstate
+
+# --- Addressables & StreamingAssets (generados) ---
+/ServerData
+/[Aa]ssets/StreamingAssets/aa*
+/[Aa]ssets/AddressableAssetsData/link.xml*
+/[Aa]ssets/Addressables_Temp*
+/[Aa]ssets/AddressableAssetsData/*/*.bin*
+
+# --- JetBrains Rider ---
+/[Aa]ssets/Plugins/Editor/JetBrains*
+*.DotSettings.user
+
+# --- Visual Scripting (autogenerado) ---
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db.meta
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/PropertyProviders
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/PropertyProviders.meta
+
+# --- Autoscenes de play mode tests ---
+/[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+# --- SO ---
+.DS_Store
+Thumbs.db
