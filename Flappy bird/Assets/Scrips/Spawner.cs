@@ -6,7 +6,7 @@ public class Spawner : MonoBehaviour
 {
     public GameObject pipePrefab;
     public float heighRange = 3.5f;
-    public float maxTime = 1f;
+    public float maxTime = 0.1f;
     private float timer;
 
     void Start()
